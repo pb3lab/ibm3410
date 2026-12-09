@@ -37,8 +37,8 @@ TBD
 
 ## Authors and Contributors
 - Cesar A. Ramirez-Sarmiento (Pontificia Universidad Católica de Chile)
-- Max Beining (Leipzig University - Example Colab Tutorials on RFDiffusion3)
-- Sergey Ovchinnikov (MIT - Code for Colab version of AlphaFold3 and OpenFold3)
+- Max Beining (Leipzig University - Initial Colab Tutorials on RFDiffusion3)
+- Sergey Ovchinnikov (MIT - Colab version of AlphaFold2, AlphaFold3 and OpenFold3)
 
 ## Licensing / Weights
 The AlphaFold3 model weights, available at the official [AlphaFold3 GitHub](https://github.com/google-deepmind/alphafold3), require requesting access directly from Google DeepMind under their [terms of use](https://github.com/google-deepmind/alphafold3/blob/main/WEIGHTS_TERMS_OF_USE.md). Foundry (RFDiffusion3/RoseTTaFold3/MPNN), OpenFold3, and Boltz-2 model weights are open-source and can be downloaded automatically.
