@@ -19,8 +19,7 @@ The following is a brief description of each tutorial, along with the software u
 |--------|-------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------|
 | Lab.01 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/pb3lab/ibm3410/blob/master/tutorials/af/AlphaFold2.ipynb) | Protein structure prediction using ColabFold with AF2 weights | AlphaFold2 [1], MMseqs2 [2], ColabFold [3] |
 | Lab.02 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/pb3lab/ibm3410/blob/master/tutorials/af/AlphaFold3_of3.ipynb) | Protein structure prediction using ColabFold with AF3/OF3 weights | AlphaFold3 [4], OpenFold3 [5], MMseqs2 [2], ColabFold [3] |
-| [Tutorial](https://github.com/pb3lab/ibm3410/blob/18963c5bdcce4aaf1fde400ddc81c1bf2c7d9194/tutorials/af/AFtutorial_MatiasMachado.pdf
-) | Tutorial on protein structure prediction using AF2 and AF3 | AlphaFold3 [4], OpenFold3 [5], MMseqs2 [2], ColabFold [3] |
+| [Tutorial](https://github.com/pb3lab/ibm3410/blob/18963c5bdcce4aaf1fde400ddc81c1bf2c7d9194/tutorials/af/AFtutorial_MatiasMachado.pdf) | Tutorial on protein structure prediction using AF2 and AF3 | AlphaFold3 [4], OpenFold3 [5], MMseqs2 [2], ColabFold [3] |
 
 ### MPNN Tutorials
 
