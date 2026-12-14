@@ -23,6 +23,8 @@ The following is a brief description of each tutorial, along with the software u
 
 ### MPNN Tutorials
 
+| Tutorial | Description                           | Software                                                        |
+|--------|-------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------|
 | Lab.01 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/pb3lab/ibm3410/blob/master/tutorials/mpnn/MPNN_full_redesign_test.ipynb) | Full Sequence Redesign of Natural Proteins with MPNN | AlphaFold2 [1], MMseqs2 [2], ColabFold [3], ProteinMPNN [6], LigandMPNN [7], SolubleMPNN [8] |
 | Lab.02 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/pb3lab/ibm3410/blob/master/tutorials/mpnn/MPNN_native_enzyme_redesign.ipynb) | Native sequence redesign with MPNN and evolutionary information | AlphaFold2 [1], MMseqs2 [2], ColabFold [3], ProteinMPNN [6], LigandMPNN [7], SolubleMPNN [8] |
 
