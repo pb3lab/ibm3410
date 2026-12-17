@@ -40,6 +40,13 @@ The following is a brief description of each tutorial, along with the software u
 | Lab.06 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/pb3lab/ibm3410/blob/master/tutorials/rfd3/RFD3_glycoprotein_binder_design.ipynb) | *De novo* macrocycle design and macrocycle binder design with RFDiffusion3 | RFDiffusion3 [1], ProteinMPNN [2], LigandMPNN [3], SolubleMPNN [4], AfCycDesign [19], Boltz-2 [7], RoseTTAFold3 [8], AtomWorks [8], 3dmol.js [13], Biotite [14], MMseqs2 [2], ColabFold [3], biopython [15], py3Dmol [13], ipSAE [16], HBPLUS [17], GEMMI [19] |
 | Lab.07 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/pb3lab/ibm3410/blob/master/tutorials/rfd3/RFD3_enzyme_design.ipynb) | *De novo* enzyme design with RFDiffusion3 | RFDiffusion3 [10], LigandMPNN [7], AlphaFold3 [4], OpenFold3 [5], Boltz-2 [11], RoseTTAFold3 [12], AtomWorks [12], 3dmol.js [13], Biotite [14], MMseqs2 [2], ColabFold [3], biopython [15], py3Dmol [13], GEMMI [17] |
 
+## Hallucination Tutorials
+
+| Tutorial | Description                           | Software                                                        |
+|--------|-------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------|
+| Lab.01 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/pb3lab/ibm3410/blob/master/tutorials/hallucination/bindcraft.ipynb) | Design of different protein binder modalities with BindCraft2 | AlphaFold2 [1], ColabDesign [20], ProteinMPNN [6], HyperMPNN [21] |
+
+
 ## Authors and Contributors
 - Cesar A. Ramirez-Sarmiento (Pontificia Universidad Católica de Chile)
 - Max Beining (Leipzig University - Initial Colab Tutorials on RFDiffusion3)
@@ -69,3 +76,5 @@ The AlphaFold3 model weights, available at the official [AlphaFold3 GitHub](http
 17. Wojdyr M. GEMMI: A library for structural biology. J Open Source Soft. 2022;7(73):4200, doi: 10.21105/joss.04200
 18. McDonald IK, Thornton JM. Satisfying hydrogen bonding potential in proteins. J Mol Biol. 1994;238(5):777-93. doi: 10.1006/jmbi.1994.1334.
 19. Rettie SA, Campbell KV, Bera AK, Kang A, Kozlov S, Bueso YF, De La Cruz J, Ahlrichs M, Cheng S, Gerben SR, Lamb M, Murray A, Adebomi V, Zhou G, DiMaio F, Ovchinnikov S, Bhardwaj G. Cyclic peptide structure prediction and design using AlphaFold2. Nat Commun. 2025;16(1):4730. doi: 10.1038/s41467-025-59940-7.
+20. Ovchinnikov S. ColabDesign: Making Protein Design accessible to all via Google Colab!. https://github.com/sokrypton/ColabDesign
+21. Ertelt M, Schlegel P, Beining M, Kaysser L, Meiler J, Schoeder CT. HyperMPNN – A general strategy to design thermostable proteins learned from hyperthermophiles. bioRxiv 2024;2024.11.26.625397. doi: 10.1101/2024.11.26.625397
