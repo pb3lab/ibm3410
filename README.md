@@ -50,8 +50,10 @@ The following is a brief description of each tutorial, along with the software u
 ## Authors and Contributors
 - Cesar A. Ramirez-Sarmiento (Pontificia Universidad Católica de Chile)
 - Max Beining (Leipzig University - Initial Colab Tutorials on RFDiffusion3)
-- Sergey Ovchinnikov (MIT - Colab version of AlphaFold2, AlphaFold3 and OpenFold3)
-- David Nannemann (Rosetta Design Group LLC - Example enzyme design campaign with a serine hydrolase) 
+- Sergey Ovchinnikov (MIT - Colab notebooks of AlphaFold2 and AlphaFold3/OpenFold3)
+- David Nannemann (Rosetta Design Group LLC - Example enzyme design campaign with a serine hydrolase)
+- Benjamin Fry (Harvard University – Initial notebook on MPNN redesign of natural proteins)
+- Martin Pacesa (University of Zurich – Colab notebook of BindCraft2)
 
 ## Licensing / Weights
 The AlphaFold3 model weights, available at the official [AlphaFold3 GitHub](https://github.com/google-deepmind/alphafold3), require requesting access directly from Google DeepMind under their [terms of use](https://github.com/google-deepmind/alphafold3/blob/main/WEIGHTS_TERMS_OF_USE.md). Foundry (RFDiffusion3/RoseTTaFold3/MPNN), ProteinMPNN, LigandMPNN, SolubleMPNN, LASErMPNN, OpenFold3, AlphaFold2 and Boltz-2 model weights are open-source and can be downloaded automatically for use.
