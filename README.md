@@ -58,6 +58,9 @@ The following is a brief description of each tutorial, along with the software u
 ## Licensing / Weights
 The AlphaFold3 model weights, available at the official [AlphaFold3 GitHub](https://github.com/google-deepmind/alphafold3), require requesting access directly from Google DeepMind under their [terms of use](https://github.com/google-deepmind/alphafold3/blob/main/WEIGHTS_TERMS_OF_USE.md). Foundry (RFDiffusion3/RoseTTaFold3/MPNN), ProteinMPNN, LigandMPNN, SolubleMPNN, LASErMPNN, OpenFold3, AlphaFold2 and Boltz-2 model weights are open-source and can be downloaded automatically for use.
 
+## Funding
+ANID FONDECYT Regular 1240205, ANID Millennium Science Initiative Program (ICN17_022)
+
 ## References
 1. Jumper J, Evans R, Pritzel A, Green T, Figurnov M, Ronneberger O, Tunyasuvunakool K, Bates R, Žídek A, Potapenko A, Bridgland A, Meyer C, Kohl SAA, Ballard AJ, Cowie A, Romera-Paredes B, Nikolov S, Jain R, Adler J, Back T, Petersen S, Reiman D, Clancy E, Zielinski M, Steinegger M, Pacholska M, Berghammer T, Bodenstein S, Silver D, Vinyals O, Senior AW, Kavukcuoglu K, Kohli P, Hassabis D. Highly accurate protein structure prediction with AlphaFold. Nature. 2021;596(7873):583-589. doi: 10.1038/s41586-021-03819-2.
 2. Steinegger M, Söding J. MMseqs2 enables sensitive protein sequence searching for the analysis of massive data sets. Nat Biotechnol. 2017;35(11):1026-1028. doi: 10.1038/nbt.3988.
