@@ -5,7 +5,7 @@
 ## Introduction
 This is an ever-evolving set of tutorials on AI for Protein Design to be executed over a **Google Colab** free cloud-computing environment.
 
-These tutorials were created November 2025 and January 2026 as part of the **IBM3410 AI for Protein Design course** for full execution over Google Colab and remote accesibility via web browsers.
+These tutorials were created November 2026 and January 2027 as part of the **IBM3410 AI for Protein Design course** for full execution over Google Colab and remote accesibility via web browsers.
 
 Each tutorial includes a brief introduction, installation instructions of the software to be used in each session and several programming, visualization and data analysis activities to be achieved during the tutorial. Some of the activities can be performed either using Colab or using the Terminal from Colab, for an experience that is closer to the use of command-line scripts for running these different software.
 
